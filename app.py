@@ -82,8 +82,6 @@ st.pyplot(fig)
 
 # Footer chữ nhỏ ở cuối trang
 st.markdown(
-    "<p style='font-size:12px; color:gray; text-align:center;'>
-"Người thực hiện: Trần Kha Thi- MSSV: [082308004363]"
-    "</p>",
+    """<p style='font-size:12px; color:gray; text-align:center;'>Người thực hiện: Trần Kha Thi - MSSV: [082308004363]</p>""",
     unsafe_allow_html=True,
 )
